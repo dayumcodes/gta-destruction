@@ -1,0 +1,1 @@
+import{I as e,Y as t,_t as n}from"./three-CMuH8bAq.js";function r(r){let[i,a,o,s]=r.rotation;return new e().compose(new n(...r.position),new t(-i,-a,-o,s).normalize(),new n(1,1,1))}function i(t){return new e().makeRotationX(-Math.PI/2).multiply(r(t))}export{i as n,r as t};
